@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "dentists": "Our Dentists",
+    "services": "Services",
+    "gallery": "Smile Gallery",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "testimonials": "Testimonials",
+    "bookNow": "Book Now",
+    "bookAppointment": "Book Appointment",
+    "callUs": "Call Us",
+    "viewAll": "View All",
+    "learnMore": "Learn More",
+    "readMore": "Read More",
+    "backToHome": "Back to Home"
+  },
+  "hero": {
+    "badge": "Alexandria's Premier Dental Clinic",
+    "title1": "Expert Dental Care",
+    "title2": "For Your Healthiest Smile",
+    "description": "Advanced dentistry with a gentle touch. From routine check-ups to complete smile transformations, we deliver exceptional care in a comfortable, welcoming environment.",
+    "cta": "Book Your Visit",
+    "emergency": "Emergency?",
+    "emergencyCare": "24/7 Care"
+  },
+  "trust": {
+    "years": "Years Experience",
+    "rating": "Patient Rating",
+    "patients": "Happy Patients",
+    "sterilization": "Sterilization",
+    "technology": "Advanced Technology",
+    "insurance": "Insurance Friendly"
+  },
+  "services": {
+    "title": "Our Services",
+    "heading": "Comprehensive Dental Care Under One Roof",
+    "description": "From preventive check-ups to advanced cosmetic transformations, we offer a full range of dental services tailored to your unique needs."
+  },
+  "about": {
+    "title": "About Us",
+    "heading": "Your Trusted Dental Care Partner in Alexandria",
+    "description": "At Plaza Dental Care, we combine expertise, technology, and genuine compassion to deliver exceptional dental experiences.",
+    "stats": {
+      "years": "Years Experience",
+      "patients": "Happy Patients",
+      "procedures": "Procedures Done",
+      "rating": "Patient Rating"
+    }
+  },
+  "dentists": {
+    "title": "Our Dentists",
+    "heading": "Meet Your Dental Care Experts",
+    "description": "Our team of dedicated specialists brings together years of experience, advanced training, and a genuine passion for patient care."
+  },
+  "gallery": {
+    "title": "Smile Gallery",
+    "heading": "Real Transformations, Real Results",
+    "description": "Browse our before and after photos to see the quality of our work.",
+    "before": "Before",
+    "after": "After"
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "heading": "What Our Patients Say",
+    "description": "Don't just take our word for it. Hear from the thousands of patients we've had the privilege to serve.",
+    "averageRating": "Average Rating",
+    "reviews": "verified patient reviews"
+  },
+  "blog": {
+    "title": "Dental Blog",
+    "heading": "Dental Health Insights & Tips",
+    "description": "Stay informed with expert advice on dental treatments, oral hygiene, and the latest in dental care."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "heading": "We're Here to Help",
+    "description": "Have a question or ready to book? Reach out through any of the channels below.",
+    "formTitle": "Send Us a Message",
+    "name": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "address": "Address",
+    "hours": "Working Hours"
+  },
+  "appointment": {
+    "title": "Book an Appointment",
+    "heading": "Schedule Your Visit",
+    "description": "Ready to transform your smile? Fill out the form below and our team will confirm your appointment shortly.",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email",
+    "service": "Service Needed",
+    "date": "Preferred Date",
+    "time": "Preferred Time",
+    "notes": "Additional Notes",
+    "submit": "Request Appointment",
+    "urgent": "Need Urgent Care?",
+    "urgentDescription": "We offer emergency appointments for urgent dental needs."
+  },
+  "pricing": {
+    "title": "Pricing & Insurance",
+    "heading": "Transparent Pricing, Quality Care",
+    "description": "We believe in clear, upfront pricing.",
+    "startingFrom": "Starting from",
+    "insurance": "Insurance & Payment Options",
+    "insuranceDescription": "We accept most major insurance plans and offer flexible payment options."
+  },
+  "faq": {
+    "title": "FAQ",
+    "heading": "Frequently Asked Questions",
+    "description": "Find answers to common questions about our services, treatments, insurance, and more."
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Us",
+    "heading": "Setting the Standard for Dental Excellence in Alexandria",
+    "description": "We combine expertise, technology, and genuine care to deliver dental experiences that exceed expectations."
+  },
+  "cta": {
+    "ready": "Ready to Transform Your Smile?",
+    "description": "Take the first step toward the smile you deserve. Our team is ready to provide you with exceptional care.",
+    "visit": "Visit Our Clinic",
+    "bookNow": "Book Appointment"
+  },
+  "footer": {
+    "description": "Premium dental clinic in Alexandria offering general, cosmetic, and restorative dentistry with advanced technology and compassionate care.",
+    "quickLinks": "Quick Links",
+    "services": "Our Services",
+    "contact": "Contact Us",
+    "rights": "All rights reserved.",
+    "followUs": "Follow Us"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "Sorry, the page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to Home",
+    "contactUs": "Contact Us"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "close": "Close",
+    "menu": "Menu",
+    "search": "Search",
+    "bookNow": "Book Now",
+    "callNow": "Call Now",
+    "emergency": "Emergency",
+    "by": "By",
+    "from": "From",
+    "startingAt": "Starting at",
+    "madeWith": "Made with",
+    "in": "in"
+  }
+}
